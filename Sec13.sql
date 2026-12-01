@@ -97,7 +97,7 @@ group by first_name, last_name order by total_order_amount desc;
 
 -- LEFT JOIN (with your original comments):
 select first_name, last_name, order_date, amount from customers -- here customer becomes the left side
-left join orders -- orders becomes the left side
+left join orders -- orders becomes the right side
 on customers.id = orders.customer_id;
 
 select order_date, amount, first_name, last_name  from orders 
